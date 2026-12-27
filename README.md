@@ -1,5 +1,5 @@
-# La Arcilla MX
+# DIRT MX
 
-Simulador de motos para el navegador: motocross 450 de 4 tiempos, 250 de 2 tiempos y BMW S1000RR, con circuito de tierra y 22 km de carretera. **Jugar: https://kayxdev.github.io/la-arcilla-mx/**
+Simulador de motos para el navegador: motocross 450, Suzuki RM-Z450 y BMW S1000RR, con un circuito de tierra escaneado de uno real, 22 km de carretera y modo foto. **Jugar: https://kayxdev.github.io/la-arcilla-mx/**
 
-En el ordenador, con teclado o mando. En el móvil, en horizontal y con controles táctiles. La primera carga descarga unos 15 MB; las otras motos se bajan al elegirlas. Autores y licencias en [CREDITOS.md](CREDITOS.md).
+En el ordenador, con teclado o mando. En el móvil, en horizontal y con controles táctiles. La primera carga descarga unos 20 MB; las otras motos se bajan al elegirlas. Autores y licencias en [CREDITOS.md](CREDITOS.md).
