@@ -11,7 +11,9 @@
 
 **Circuito, Suzuki RM-Z450, casco y botas**: modelos aportados por el autor del proyecto; no se pueden reutilizar
 
-**Árboles, plantas y suelos**: [Poly Haven](https://polyhaven.com), CC0
+**Árboles, plantas, suelos y herramientas del taller**: [Poly Haven](https://polyhaven.com), CC0
+
+**Mapa de Les Palmeres** (datos modificados para el juego): calles y setos de © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), licencia ODbL; casas y parcelas de la Dirección General del Catastro; relieve y ortofoto PNOA 2024 del Govern de les Illes Balears (IDEIB) e Instituto Geográfico Nacional
 
 **Programas incluidos**: [Three.js](https://threejs.org) (MIT, © three.js authors) y [Rapier](https://rapier.rs) (Apache 2.0, © Dimforge)
 
