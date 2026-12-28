@@ -3,17 +3,24 @@
 **Sonido del motor** (editado: recortado, igualado de volumen y tono)
 - Yamaha YZ450F y Honda 250F: madmini, https://freesound.org/s/192399/ y https://freesound.org/s/192388/, licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Honda CRF250: richwise, https://freesound.org/s/361407/, CC0
+- Patada de arranque: Honda CRM 250, de martian, https://freesound.org/s/148855/, licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Motor de 4 cilindros de la S1000RR: Suzuki GSX-R 750, colección «Suzuki GSXR 750 Motorcycle», usada con licencia (este audio no se puede reutilizar)
 
 **Cuerpo de los pilotos** (modificado: postura, ropa y protecciones nuevas): «Male body base mesh (highpoly)» de Mandrake, https://sketchfab.com/3d-models/9311f4f8fa1a4fe4bb0027ff7e8fd795, licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 **BMW S1000RR** (adaptada para el juego): «BMW S1000RR» de OUTPISTON, https://sketchfab.com/3d-models/bmw-s1000rr-eb73c4bdb3814e229c16cf791ae53818, licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Los archivos `rr*` siguen con esa misma licencia y no se pueden usar para ganar dinero
 
-**Circuito, Suzuki RM-Z450, casco y botas**: modelos aportados por el autor del proyecto; no se pueden reutilizar
+**KTM 450 SX-F** (adaptada para el juego): «KTM 450 SX-F 2026 (fan model)» de Dorik, https://sketchfab.com/3d-models/ktm-450-sx-f-2026-fan-model-eed38ea57cef4f96835ca13397823417, licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**Honda CRF250R** (adaptada para el juego, separada en piezas y con palanca de arranque añadida): «Honda CRF250R 2022 (fan model)» de Dorik, https://sketchfab.com/3d-models/honda-crf250r-2022-fan-model-52e80afbdd06484a94836156be960429, licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**Escapes de la Honda** (adaptados para el juego), licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+- «Escape Moto», de Axel_Gibran_UTJ, https://sketchfab.com/3d-models/escape-moto-0aaf1728509c4dd9b85ff9404b3d07cf
+- «SC Project CR-T Exhaust», de blakebella, https://sketchfab.com/3d-models/sc-project-cr-t-exhaust-0771c00e2b684b48aab1194986d0e4e6
+
+**Circuito, casco y botas**: modelos aportados por el autor del proyecto; no se pueden reutilizar
 
 **Árboles, plantas, suelos y herramientas del taller**: [Poly Haven](https://polyhaven.com), CC0
-
-**Mapa de Les Palmeres** (datos modificados para el juego): calles y setos de © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), licencia ODbL; casas y parcelas de la Dirección General del Catastro; relieve y ortofoto PNOA 2024 del Govern de les Illes Balears (IDEIB) e Instituto Geográfico Nacional
 
 **Programas incluidos**: [Three.js](https://threejs.org) (MIT, © three.js authors) y [Rapier](https://rapier.rs) (Apache 2.0, © Dimforge)
 
@@ -25,4 +32,4 @@
 >
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-Proyecto de aficionado. BMW, Suzuki, Fox, Supreme, Alpinestars y las demás marcas son de sus dueños; este juego no tiene relación con ellas.
+Proyecto de aficionado. BMW, Honda, KTM, SC Project, Monster Energy, Fox, Supreme, Alpinestars y las demás marcas son de sus dueños; este juego no tiene relación con ellas.
