@@ -11,7 +11,7 @@
 
 **Circuito, Suzuki RM-Z450, casco y botas**: modelos aportados por el autor del proyecto; no se pueden reutilizar
 
-**Árboles, suelos y cielos**: [Poly Haven](https://polyhaven.com), CC0
+**Árboles, plantas y suelos**: [Poly Haven](https://polyhaven.com), CC0
 
 **Programas incluidos**: [Three.js](https://threejs.org) (MIT, © three.js authors) y [Rapier](https://rapier.rs) (Apache 2.0, © Dimforge)
 
