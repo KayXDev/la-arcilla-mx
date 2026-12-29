@@ -6,6 +6,8 @@
 - Patada de arranque: Honda CRM 250, de martian, https://freesound.org/s/148855/, licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Motor de 4 cilindros de la S1000RR: Suzuki GSX-R 750, colección «Suzuki GSXR 750 Motorcycle», usada con licencia (este audio no se puede reutilizar)
 
+**Herramientas, golpes y piezas del taller** (editados), CC0, de freesound.org: AlaskaRobotics, CapsLok, SamsterBirdies, draftcraft, Timmeh515, mixtus, newagesoup, Jofae, EchoCinematics, RutgerMuller, mjvilches, Rvgerxini, BorzSounds, WeeJee_vdH, Breviceps, mireia_af y megashroom
+
 **Cuerpo de los pilotos** (modificado: postura, ropa y protecciones nuevas): «Male body base mesh (highpoly)» de Mandrake, https://sketchfab.com/3d-models/9311f4f8fa1a4fe4bb0027ff7e8fd795, licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 **BMW S1000RR** (adaptada para el juego): «BMW S1000RR» de OUTPISTON, https://sketchfab.com/3d-models/bmw-s1000rr-eb73c4bdb3814e229c16cf791ae53818, licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Los archivos `rr*` siguen con esa misma licencia y no se pueden usar para ganar dinero
