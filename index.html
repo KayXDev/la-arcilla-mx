@@ -7,7 +7,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#12161a">
+<meta name="apple-mobile-web-app-title" content="DIRT MX">
 <title>DIRT MX</title>
+<script>if (location.protocol !== 'file:') { const pon = (rel, href) => { const l = document.createElement('link'); l.rel = rel; l.href = href; document.head.append(l); }; pon('apple-touch-icon', './app/icono-180.png');      // instalar como app: solo desde la dirección con ?app
+  if (new URLSearchParams(location.search).has('app')) pon('manifest', './app/manifest.webmanifest'); }</script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%2311161b%22/%3E%3Cg transform=%22translate%289.8 20.5%29 scale%28.178%29 skewX%28-12%29%22%3E%3Cpath d=%22M14 100L14 0L44 0L70 40L96 0L126 0L126 100L98 100L98 46L70 88L42 46L42 100Z%22 fill=%22%23fff%22/%3E%3Cpath d=%22M131 0L165 0L187 31L225 -24L265 -24L206 50L243 100L208 100L185 68L149 121L-3 121L3 112L107 110L166 45Z%22 fill=%22%23ffc21a%22 stroke=%22%2311161b%22 stroke-width=%227%22 paint-order=%22stroke%22/%3E%3C/g%3E%3C/svg%3E">
 <style>
   :root { --ink:#f3f4f5; --dim:#aeb5bc; --line:#f4f1e838; --amber:#ffc21a; --red:#ff4a2e; --plate:#11161bd9; }
