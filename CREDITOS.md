@@ -22,9 +22,11 @@
 
 **Circuito, casco y botas**: modelos aportados por el autor del proyecto; no se pueden reutilizar
 
-**Árboles, plantas, suelos y herramientas del taller**: [Poly Haven](https://polyhaven.com), CC0
+**Árboles, plantas, suelos, herramientas y muebles** (taller, patio, casa, gasolinera y café): [Poly Haven](https://polyhaven.com), CC0
 
-**Programas incluidos**: [Three.js](https://threejs.org) (MIT, © three.js authors) y [Rapier](https://rapier.rs) (Apache 2.0, © Dimforge)
+**Letra**: Archivo, de Omnibus-Type, licencia [SIL Open Font License 1.1](https://openfontlicense.org)
+
+**Programas incluidos**: [Three.js](https://threejs.org) (MIT, © three.js authors) y [Rapier](https://rapier.rs) (Apache 2.0, © Dimforge). El guardado en la nube usa [Firebase](https://firebase.google.com) (Apache 2.0, © Google), que se carga desde sus servidores
 
 **Nitidez de la imagen**: AMD FidelityFX Super Resolution 1.0 (adaptado para el juego), licencia MIT:
 
