@@ -135,3 +135,5 @@ body #entrada .capa { padding:40px 44px } body #entrada .logo { width:300px; mar
 /* Botón de pantalla completa */
 #i-completa .volver, .completa #i-completa .ir { display:none } .completa #i-completa .volver { display:inline }
 .opcion .pista { margin:0; font-size:14px; color:var(--suave); text-align:right; max-width:34ch }
+
+.reparto { display:grid; gap:0; padding-right:16px } .reparto > div { display:grid; grid-template-columns:1fr 150px 150px; align-items:center; gap:12px; min-height:42px; font-size:16px; border-bottom:1px solid #ffffff14 } .reparto .titulos { min-height:30px } .reparto .titulos b { text-align:center; font-size:13px; font-weight:650; color:var(--suave) } .reparto button { padding:7px 8px 8px; font-size:15px; font-weight:700; text-align:center; color:var(--ink); background:#ffffff1c; border:0; border-radius:4px; cursor:pointer } .reparto button:hover,.reparto button:focus-visible { background:#ffffff38 } .reparto button.ya { color:#14181c; background:#ffc21a } .finos { margin-bottom:18px; padding-right:16px }
