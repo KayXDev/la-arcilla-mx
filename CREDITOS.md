@@ -19,6 +19,8 @@
 
 **Honda CRF250R** (adaptada para el juego, separada en piezas y con palanca de arranque añadida): «Honda CRF250R 2022 (fan model)» de Dorik, https://sketchfab.com/3d-models/honda-crf250r-2022-fan-model-52e80afbdd06484a94836156be960429, licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
+**Yamaha Banshee 350** (adaptada para el juego: separada en piezas, con materiales, cadena y freno añadidos). This work is based on "Yamaha banshee 350" (https://sketchfab.com/3d-models/yamaha-banshee-350-f4853d97007a4da9b0e86fa39c55577d) by Ritowelchapio (https://sketchfab.com/Ritowelchapio), licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Los gráficos del quad los aporta el autor del proyecto y no se pueden reutilizar. Suena con la grabación de la KTM 450
+
 **Escapes de la Honda** (adaptados para el juego), licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 - «Escape Moto», de Axel_Gibran_UTJ, https://sketchfab.com/3d-models/escape-moto-0aaf1728509c4dd9b85ff9404b3d07cf
 - «SC Project CR-T Exhaust», de blakebella, https://sketchfab.com/3d-models/sc-project-cr-t-exhaust-0771c00e2b684b48aab1194986d0e4e6
@@ -41,4 +43,4 @@
 >
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-Proyecto de aficionado. BMW, Honda, KTM, SC Project, Monster Energy, Fox, Supreme, Alpinestars y las demás marcas son de sus dueños; este juego no tiene relación con ellas.
+Proyecto de aficionado. BMW, Honda, KTM, Yamaha, SC Project, Monster Energy, Fox, Supreme, Alpinestars y las demás marcas son de sus dueños; este juego no tiene relación con ellas.
