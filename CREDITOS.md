@@ -11,6 +11,8 @@
 
 **Herramientas, golpes y piezas del taller** (editados), CC0, de freesound.org: AlaskaRobotics, CapsLok, SamsterBirdies, draftcraft, Timmeh515, mixtus, newagesoup, Jofae, EchoCinematics, RutgerMuller, mjvilches, Rvgerxini, BorzSounds, WeeJee_vdH, Breviceps, mireia_af y megashroom
 
+**Golpes contra el asfalto y plástico** (editados), CC0, de freesound.org: bouncyballblue, ChristopherJngs
+
 **Coches, claxon y móvil** (editados), CC0, de freesound.org: dankri2, keweldog, mobaudio
 
 **Cuerpo de los pilotos** (modificado: postura, ropa y protecciones nuevas): «Male body base mesh (highpoly)» de Mandrake, https://sketchfab.com/3d-models/9311f4f8fa1a4fe4bb0027ff7e8fd795, licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
