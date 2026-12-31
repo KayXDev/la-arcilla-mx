@@ -5,6 +5,8 @@
 - Honda CRF250: richwise, https://freesound.org/s/361407/, CC0
 - Patada de arranque: Honda CRM 250, de martian, https://freesound.org/s/148855/, licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Motor de 4 cilindros de la S1000RR: Suzuki GSX-R 750, colección «Suzuki GSXR 750 Motorcycle», usada con licencia (este audio no se puede reutilizar)
+- KTM 450 y Honda con escape de competición (Suzuki RM-Z450) y KTM 250 (TM 125): grabaciones de Pole Position Production, de los lotes [Sonniss GDC Game Audio Bundle](https://sonniss.com/gameaudiogdc/). Estos audios no se pueden reutilizar sueltos
+- Cambio de marchas, suspensión y manetas: «KTM 250 Enduro Motorbike», de 344 Audio, usada con licencia (este audio no se puede reutilizar)
 
 **Herramientas, golpes y piezas del taller** (editados), CC0, de freesound.org: AlaskaRobotics, CapsLok, SamsterBirdies, draftcraft, Timmeh515, mixtus, newagesoup, Jofae, EchoCinematics, RutgerMuller, mjvilches, Rvgerxini, BorzSounds, WeeJee_vdH, Breviceps, mireia_af y megashroom
 
@@ -19,6 +21,8 @@
 **Escapes de la Honda** (adaptados para el juego), licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 - «Escape Moto», de Axel_Gibran_UTJ, https://sketchfab.com/3d-models/escape-moto-0aaf1728509c4dd9b85ff9404b3d07cf
 - «SC Project CR-T Exhaust», de blakebella, https://sketchfab.com/3d-models/sc-project-cr-t-exhaust-0771c00e2b684b48aab1194986d0e4e6
+
+**Personas de las tiendas** (adaptadas para el juego): [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox), licencia MIT, © Microsoft Corporation. El aviso completo está en `licencias/personas-rocketbox.txt`
 
 **Circuito, casco y botas**: modelos aportados por el autor del proyecto; no se pueden reutilizar
 
