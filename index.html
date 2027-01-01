@@ -59,7 +59,11 @@
   .tactil .tach { left:auto; right:calc(346px + var(--sd)); bottom:auto; top:calc(6px + var(--sa)); width:112px; height:112px } .tactil .cifra { top:33px } .tactil #speed { font-size:36px } .tactil .unit { font-size:9px; margin-top:5px } .tactil #gear { font-size:22px; bottom:6px; min-width:20px } .tactil #tc { top:17px; font-size:9px }
   .tactil .esquina { right:calc(20px + var(--sd)); top:calc(14px + var(--sa)) } .tactil .esquina .icono { width:46px; height:46px } .tactil #aviso { top:calc(84px + var(--sa)); font-size:15px } .tactil #fps { top:auto; bottom:calc(6px + var(--sb)); font-size:13px }
   .tactil #mapa { width:104px; height:104px; right:calc(18px + var(--sd)); top:calc(68px + var(--sa)) }
-  .tactil #msg { top:30%; width:70% } .tactil #msg b { font-size:22px } .tactil #msg span { font-size:13px }
+  /* Los avisos normales, a la izquierda, debajo de las tareas: se leen si se quiere y no tapan la carretera */
+  #hud #msg.chico { left:32px; top:var(--aviso,28px); bottom:auto; transform:none; width:max-content; max-width:290px; padding:6px 13px 8px 12px; border-radius:8px; border-left:2px solid #ffffff2e; background:#0a0e1280; text-align:left; animation:entraAviso .3s ease-out } #hud #msg.chico.grave { border-left-color:var(--amber,#ffc21a) }
+  #msg.chico b { font-size:13.5px; line-height:1.25; font-stretch:100%; font-weight:700; color:#ffffffe6 } #msg.chico span { display:block; font-size:12.5px; line-height:1.3; color:#ffffff9c } #msg.chico span:empty { display:none } @keyframes entraAviso { from { opacity:0; translate:-8px 0 } }
+  .tactil #hud #msg.chico { left:max(14px,env(safe-area-inset-left)); max-width:44vw } .tactil #msg.chico b { font-size:12.5px } .tactil #msg.chico span { font-size:11.5px }
+  .tactil #msg:not(.chico) { top:30%; width:70% } .tactil #msg:not(.chico) b { font-size:22px } .tactil #msg:not(.chico) span { font-size:13px }
   #touch { position:fixed; inset:0; touch-action:none; text-shadow:0 1px 3px #000a }
   #touch > *,#touch .zona { touch-action:none } #touch button { padding:0; color:var(--ink); background:#0d1013a6; box-shadow:inset 0 0 0 1.5px #f4f1e855; display:grid; place-items:center } #touch button:active { background:#f4f1e84d }
   .zona { position:absolute; left:0; bottom:0; width:46%; height:78% }
@@ -73,7 +77,7 @@
   .marchas { position:absolute; right:calc(224px + var(--sd)); bottom:calc(16px + var(--sb)); display:none; flex-direction:column; gap:10px } .manual .marchas { display:flex } .marchas button { width:60px; height:57px; font-size:15px }
   .tactil .solo-tactil { display:revert } .tactil .solo-pc { display:none !important }
 </style>
-  <script type="module" crossorigin src="./assets/index-DNW3LL-x.js"></script>
+  <script type="module" crossorigin src="./assets/index-Cb4xPrEW.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-qOPlL3qM.css">
 </head>
 <body>
@@ -165,7 +169,7 @@
       <button class="op fuerte" id="go" hidden>Continuar</button><button class="op" id="vuelve" hidden>Volver a la salida</button><button class="op" id="abrePruebas" hidden>Menú de pruebas</button><button class="op" data-ir="controles">Ajustes</button><button class="op" data-foto>Modo foto</button><button class="op" data-ir="historia">Partidas</button><button class="op" id="inicio" hidden>Salir al inicio</button>
     </nav>
     <aside class="parte solo-pausa" id="parte"></aside>
-    <div class="base"><p class="version">v0.21.16 <b>Alpha</b></p><button class="menudo" data-ir="novedades">Novedades</button><button class="menudo" data-ir="creditos">Créditos</button></div>
+    <div class="base"><p class="version">v0.21.17 <b>Alpha</b></p><button class="menudo" data-ir="novedades">Novedades</button><button class="menudo" data-ir="creditos">Créditos</button></div>
     <div class="arriba solo-tactil"><button class="bCompleta" hidden><svg class="i"><use href="#i-completa"/></svg></button><button class="disc" aria-label="Únete al Discord" onclick="window.open('https://discord.gg/999wrld','_blank','noopener')"><svg viewBox="0 0 24 24"><use href="#i-discord"/></svg></button><button data-ir="novedades"><span>Novedades</span></button><button data-foto aria-label="Modo foto"><svg class="i"><use href="#i-foto"/></svg></button><button data-ir="controles" aria-label="Ajustes"><svg class="i"><use href="#i-ajustes"/></svg></button></div>
     <div class="pausada solo-tactil" id="tPausa" hidden><b>En pausa</b><button id="tVuelve"><span>Volver a la salida</span></button><button id="tInicio"><span>Inicio</span></button></div>
     <div class="mesa solo-tactil"><button class="losa" data-ir="escenario"><img alt="" id="tPista"><span class="txt"><em>Circuito</em><strong id="tPistaN"></strong><small id="tPistaD"></small></span></button><button class="losa" data-ir="moto"><img alt="" id="tMoto"><span class="txt"><em>Moto</em><strong id="tMotoN"></strong><small id="tMotoD"></small></span></button><button class="losa ropa" data-ir="trajes"><span class="tela" id="tTela"></span><span class="txt"><em>Equipación</em><strong id="tTelaN"></strong></span></button><button class="salir" data-correr id="tCorrer"><span>Correr</span></button></div>
@@ -225,6 +229,7 @@
 <div class="opcion fija" data-ayuda="brillo"><h3>Brillo<small></small></h3><div class="desliza"><input type="range" id="brillo" min="50" max="150" step="5" aria-label="Brillo"><output id="brilloN" for="brillo"></output></div></div>
 <div class="opcion fija" data-ayuda="fov"><h3>Campo de visión<small></small></h3><div class="desliza"><input type="range" id="fov" step="1" aria-label="Campo de visión"><output id="fovN" for="fov"></output></div></div>
 <div class="opcion " data-ayuda="cabeza"><h3>Movimiento de la cabeza<small></small></h3><div class="desliza"><input type="range" id="cabeza" min="0" max="150" step="5" aria-label="Movimiento de la cabeza"><output id="cabezaN" for="cabeza"></output></div></div>
+<div class="opcion " data-ayuda="avisos"><h3>Avisos en pantalla<small></small></h3><div class="pick" role="group" aria-label="Avisos en pantalla"><button data-avisos="minimos"><span>Mínimos</span></button><button data-avisos="justos"><span>Los justos</span></button><button data-avisos="todos"><span>Todos</span></button></div></div>
 <div class="opcion " data-ayuda="hud"><h3>Marcadores en pantalla<small></small></h3><div class="pick" role="group" aria-label="Marcadores"><button data-hud="nada"><span>Ninguno</span></button><button data-hud="limpio"><span>Limpio</span></button><button data-hud="completo" class="solo-pc"><span>Completo</span></button></div></div>
 <div class="opcion" id="opCompleta" data-ayuda="pantalla"><h3>Pantalla completa<small></small></h3><div class="pick" role="group" aria-label="Pantalla completa"><button data-completa="0"><span>No</span></button><button data-completa="1"><span>Sí</span></button></div></div>
 <div class="opcion" id="opInicio" data-ayuda="inicio" hidden><h3>Pantalla completa<small></small></h3><p class="pista">En iPhone: pulsa Compartir y «Añadir a pantalla de inicio»</p></div>
@@ -254,6 +259,6 @@
 </div>
 <div id="fps" hidden></div>
 <div id="aviso" role="status" hidden></div>
-<div id="load"><div class="foto-carga"></div><svg class="logo" role="img" aria-label="DIRT MX"><use href="#logo"/></svg><div class="pie-carga"><div><b id="loadTit"></b><span id="loadTip"></span></div><div class="avance"><span id="loadTxt">Preparando…</span><div class="lbar"><div id="loadBar"></div></div></div><p class="version">v0.21.16 <b>Alpha</b></p></div></div>
+<div id="load"><div class="foto-carga"></div><svg class="logo" role="img" aria-label="DIRT MX"><use href="#logo"/></svg><div class="pie-carga"><div><b id="loadTit"></b><span id="loadTip"></span></div><div class="avance"><span id="loadTxt">Preparando…</span><div class="lbar"><div id="loadBar"></div></div></div><p class="version">v0.21.17 <b>Alpha</b></p></div></div>
 </body>
 </html>
